@@ -1,6 +1,6 @@
 {
-  "version": 22,
-  "lastUpdate": "2026-12-01",
+  "version": 23,
+  "lastUpdate": "2026-12-17",
   "baseUrl": "https://raw.githubusercontent.com/pacbak/FindIt-Release/main/",
   "files": {
     "national": "NAT_AUTRES/data_national.json",
